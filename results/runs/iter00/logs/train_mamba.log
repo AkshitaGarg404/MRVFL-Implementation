@@ -1,0 +1,5 @@
+training mamba scheduler on fmnist: 15 episodes x 10 rounds
+  episode=1  reward=126.3432  success_rate=0.8961  accuracy=0.5341  dual_lambda=0.0000  actor_loss=-1.0885  critic_loss=0.2259  term_time=0.5778  term_acc=-0.0454  term_fair=0.0331  term_acc_absmean=0.2447  fail_rate=0.0489
+  episode=2  reward=189.0681  success_rate=0.9421  accuracy=0.4373  dual_lambda=0.0000  actor_loss=-1.8294  critic_loss=0.2173  term_time=0.7254  term_acc=0.0754  term_fair=0.0322  term_acc_absmean=0.2684  fail_rate=0.0575
+  episode=3  reward=202.2285  success_rate=0.9799  accuracy=0.5059  dual_lambda=0.0000  actor_loss=-2.4773  critic_loss=0.2332  term_time=0.7935  term_acc=0.0900  term_fair=0.0338  term_acc_absmean=0.2818  fail_rate=0.0206
+  episode=4  reward=177.2219  success_rate=0.9545  accuracy=0.4752  dual_lambda=0.0000  actor_loss=-3.0016  critic_loss=0.2894  term_time=0.8425  term_acc=0.1231  term_fair=0.0278  term_acc_absmean=0.4829  fail_rate=0.0455

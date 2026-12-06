@@ -1,0 +1,14 @@
+== fig9: Fig. 9: scheduling efficiency (round time, selection time, #successful vehicles).
+  fmnist   mrvfl:constant           seed=0 density10_constant rounds=50 final_acc=nan  mean_round_time=679.3s  (132s)
+  fmnist   mrvfl:constant           seed=1 density10_constant rounds=50 final_acc=nan  mean_round_time=749.0s  (152s)
+  fmnist   mrvfl:constant           seed=2 density10_constant rounds=50 final_acc=nan  mean_round_time=979.4s  (208s)
+  fmnist   mrvfl:greedy             seed=0 density10_greedy rounds=50 final_acc=nan  mean_round_time=997.4s  (246s)
+  fmnist   mrvfl:greedy             seed=1 density10_greedy rounds=50 final_acc=nan  mean_round_time=993.1s  (175s)
+  fmnist   mrvfl:greedy             seed=2 density10_greedy rounds=50 final_acc=nan  mean_round_time=979.4s  (163s)
+  fmnist   mrvfl:constant           seed=0 density20_constant rounds=50 final_acc=nan  mean_round_time=348.4s  (115s)
+  fmnist   mrvfl:constant           seed=1 density20_constant rounds=50 final_acc=nan  mean_round_time=372.5s  (131s)
+  fmnist   mrvfl:constant           seed=2 density20_constant rounds=50 final_acc=nan  mean_round_time=942.5s  (308s)
+  fmnist   mrvfl:greedy             seed=0 density20_greedy rounds=50 final_acc=nan  mean_round_time=996.7s  (280s)
+  fmnist   mrvfl:greedy             seed=1 density20_greedy rounds=50 final_acc=nan  mean_round_time=999.2s  (197s)
+  fmnist   mrvfl:greedy             seed=2 density20_greedy rounds=50 final_acc=nan  mean_round_time=986.1s  (120s)
+== fig12: Figs. 12 & 13: MR-VFL vs synchronous and asynchronous benchmarks (accuracy, loss).

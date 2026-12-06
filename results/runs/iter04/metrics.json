@@ -1,0 +1,400 @@
+{
+ "checks": [
+  {
+   "fig": "8",
+   "claim": "Sigmoid macro has the highest early accuracy (rounds 1-20)",
+   "pass": false,
+   "detail": "AVFL (constant) 0.390, AVFL (linear) 0.346, AVFL (sigmoid) 0.339, FedAvg 0.429"
+  },
+  {
+   "fig": "8",
+   "claim": "Sigmoid beats linear early (the paper's own example: Sec. VI-G, within 20 rounds)",
+   "pass": false,
+   "detail": "sigmoid 0.339 vs linear 0.346"
+  },
+  {
+   "fig": "8",
+   "claim": "Sigmoid macro has the highest final accuracy",
+   "pass": true,
+   "detail": "AVFL (constant) 0.768, AVFL (linear) 0.769, AVFL (sigmoid) 0.779, FedAvg 0.749"
+  },
+  {
+   "fig": "11",
+   "claim": "AVFL with macro scheduling beats AVFL without (early and final)",
+   "pass": false,
+   "detail": "macro early 0.339 / final 0.779 vs constant early 0.390 / final 0.768"
+  },
+  {
+   "fig": "9",
+   "claim": "constant, density 10: MR-VFL has the shortest round time",
+   "pass": false,
+   "detail": "AVFL+filter 968.9, FedAvg 1000.0, FEDDATE-CS 934.4, MR-VFL 941.9"
+  },
+  {
+   "fig": "9",
+   "claim": "constant, density 10: MR-VFL schedules faster than FEDDATE-CS and AVFL+filter",
+   "pass": false,
+   "detail": "AVFL+filter 737.8, FedAvg 602.8, FEDDATE-CS 894.0, MR-VFL 741.5"
+  },
+  {
+   "fig": "9",
+   "claim": "constant, density 10: MR-VFL reliably reaches the 20 required updates (>= 95%)",
+   "pass": false,
+   "detail": "AVFL+filter 17.8, FedAvg 12.1, FEDDATE-CS 17.3, MR-VFL 18.4"
+  },
+  {
+   "fig": "9",
+   "claim": "constant, density 20: MR-VFL has the shortest round time",
+   "pass": false,
+   "detail": "AVFL+filter 904.4, FedAvg 1000.0, FEDDATE-CS 515.5, MR-VFL 839.1"
+  },
+  {
+   "fig": "9",
+   "claim": "constant, density 20: MR-VFL schedules faster than FEDDATE-CS and AVFL+filter",
+   "pass": true,
+   "detail": "AVFL+filter 360.4, FedAvg 280.6, FEDDATE-CS 510.1, MR-VFL 359.1"
+  },
+  {
+   "fig": "9",
+   "claim": "constant, density 20: MR-VFL reliably reaches the 20 required updates (>= 95%)",
+   "pass": false,
+   "detail": "AVFL+filter 18.2, FedAvg 12.2, FEDDATE-CS 20.0, MR-VFL 18.6"
+  },
+  {
+   "fig": "9",
+   "claim": "greedy, density 10: MR-VFL has the shortest round time",
+   "pass": true,
+   "detail": "AVFL+filter 1000.0, FedAvg 1000.0, FEDDATE-CS 1000.0, MR-VFL 997.1"
+  },
+  {
+   "fig": "9",
+   "claim": "greedy, density 10: MR-VFL completes selection fastest",
+   "pass": false,
+   "detail": "AVFL+filter 955.0, FedAvg 964.6, FEDDATE-CS 943.7, MR-VFL 952.0"
+  },
+  {
+   "fig": "9",
+   "claim": "greedy, density 10: MR-VFL schedules the most vehicles successfully",
+   "pass": true,
+   "detail": "AVFL+filter 23.3, FedAvg 18.9, FEDDATE-CS 18.1, MR-VFL 23.8"
+  },
+  {
+   "fig": "9",
+   "claim": "greedy, density 20: MR-VFL has the shortest round time",
+   "pass": true,
+   "detail": "AVFL+filter 1000.0, FedAvg 1000.0, FEDDATE-CS 1000.0, MR-VFL 997.9"
+  },
+  {
+   "fig": "9",
+   "claim": "greedy, density 20: MR-VFL completes selection fastest",
+   "pass": true,
+   "detail": "AVFL+filter 978.9, FedAvg 983.0, FEDDATE-CS 973.3, MR-VFL 972.8"
+  },
+  {
+   "fig": "9",
+   "claim": "greedy, density 20: MR-VFL schedules the most vehicles successfully",
+   "pass": true,
+   "detail": "AVFL+filter 46.1, FedAvg 37.9, FEDDATE-CS 36.5, MR-VFL 47.0"
+  },
+  {
+   "fig": "12",
+   "claim": "MR-VFL has the highest final accuracy of all benchmarks",
+   "pass": false,
+   "detail": "FADAS 0.808, MR-VFL (sigmoid) 0.795, FedAsync 0.791, FEDDATE-CS 0.775, FDL-FL 0.755, PORT 0.753, FedAvg 0.749, FedBuff 0.731"
+  },
+  {
+   "fig": "13",
+   "claim": "MR-VFL converges fastest (lowest training loss averaged over all rounds)",
+   "pass": false,
+   "detail": "FEDDATE-CS 0.764, FedAvg 0.810, MR-VFL (sigmoid) 0.817, FedAsync 0.858, FADAS 0.869, PORT 0.889, FedBuff 0.959, FDL-FL 1.137"
+  }
+ ],
+ "metrics": {
+  "fig8": [
+   {
+    "spec": "avfl:constant",
+    "method": "AVFL (constant)",
+    "seeds": 3,
+    "final": 0.7676866666666665,
+    "final_std": 0.017924704243647154,
+    "early": 0.3896133333333333,
+    "early_std": 0.003942660551229621,
+    "all_rounds": 0.67821
+   },
+   {
+    "spec": "avfl:macro:linear",
+    "method": "AVFL (linear)",
+    "seeds": 3,
+    "final": 0.7687399999999999,
+    "final_std": 0.023079202759194214,
+    "early": 0.34645666666666664,
+    "early_std": 0.02215258801033315,
+    "all_rounds": 0.6726238333333332
+   },
+   {
+    "spec": "avfl:macro:sigmoid",
+    "method": "AVFL (sigmoid)",
+    "seeds": 3,
+    "final": 0.7788066666666666,
+    "final_std": 0.021261196788724953,
+    "early": 0.33873500000000006,
+    "early_std": 0.04254709880434464,
+    "all_rounds": 0.674347
+   },
+   {
+    "spec": "fedavg",
+    "method": "FedAvg",
+    "seeds": 3,
+    "final": 0.7485533333333333,
+    "final_std": 0.02503374966364849,
+    "early": 0.42874166666666663,
+    "early_std": 0.035492391281637954,
+    "all_rounds": 0.6835396666666665
+   }
+  ],
+  "fig9": [
+   {
+    "mode": "constant",
+    "density": 10,
+    "base": "avfl_filter",
+    "round_time": 968.9000504400792,
+    "selection_time": 737.7815460483044,
+    "n_success": 17.845,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 10,
+    "base": "fedavg",
+    "round_time": 1000.0,
+    "selection_time": 602.78,
+    "n_success": 12.055,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 10,
+    "base": "feddate_cs",
+    "round_time": 934.3962799295595,
+    "selection_time": 894.0175579426574,
+    "n_success": 17.323333333333334,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 10,
+    "base": "mrvfl",
+    "round_time": 941.9331561749902,
+    "selection_time": 741.5394406929798,
+    "n_success": 18.425,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 20,
+    "base": "avfl_filter",
+    "round_time": 904.3738860991401,
+    "selection_time": 360.417585141455,
+    "n_success": 18.22,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 20,
+    "base": "fedavg",
+    "round_time": 1000.0,
+    "selection_time": 280.56,
+    "n_success": 12.188333333333333,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 20,
+    "base": "feddate_cs",
+    "round_time": 515.532415117782,
+    "selection_time": 510.09833575610236,
+    "n_success": 19.99,
+    "n_required": 20.0
+   },
+   {
+    "mode": "constant",
+    "density": 20,
+    "base": "mrvfl",
+    "round_time": 839.1371497564493,
+    "selection_time": 359.10533942927583,
+    "n_success": 18.638333333333332,
+    "n_required": 20.0
+   },
+   {
+    "mode": "greedy",
+    "density": 10,
+    "base": "avfl_filter",
+    "round_time": 1000.0,
+    "selection_time": 955.0066666666667,
+    "n_success": 23.258333333333333,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 10,
+    "base": "fedavg",
+    "round_time": 1000.0,
+    "selection_time": 964.6033333333334,
+    "n_success": 18.93166666666667,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 10,
+    "base": "feddate_cs",
+    "round_time": 1000.0,
+    "selection_time": 943.7483333333333,
+    "n_success": 18.118333333333332,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 10,
+    "base": "mrvfl",
+    "round_time": 997.1329811084134,
+    "selection_time": 952.0074043043365,
+    "n_success": 23.813333333333333,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 20,
+    "base": "avfl_filter",
+    "round_time": 1000.0,
+    "selection_time": 978.8683333333333,
+    "n_success": 46.056666666666665,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 20,
+    "base": "fedavg",
+    "round_time": 1000.0,
+    "selection_time": 983.0266666666666,
+    "n_success": 37.86333333333334,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 20,
+    "base": "feddate_cs",
+    "round_time": 1000.0,
+    "selection_time": 973.285,
+    "n_success": 36.461666666666666,
+    "n_required": 1000000.0
+   },
+   {
+    "mode": "greedy",
+    "density": 20,
+    "base": "mrvfl",
+    "round_time": 997.8681302704277,
+    "selection_time": 972.7806086150272,
+    "n_success": 46.98166666666667,
+    "n_required": 1000000.0
+   }
+  ],
+  "fig12": [
+   {
+    "spec": "fadas",
+    "method": "FADAS",
+    "seeds": 3,
+    "final": 0.8082666666666668,
+    "final_std": 0.01783213827771521,
+    "early": 0.38341833333333336,
+    "early_std": 0.00825439007774382,
+    "all_rounds": 0.6961740000000001,
+    "loss_all_rounds": 0.8692662998860676,
+    "loss_final": 0.5252572859700521
+   },
+   {
+    "spec": "fdl_fl",
+    "method": "FDL-FL",
+    "seeds": 3,
+    "final": 0.7549733333333334,
+    "final_std": 0.025372732520474735,
+    "early": 0.31990166666666664,
+    "early_std": 0.00802708574487378,
+    "all_rounds": 0.6379638333333334,
+    "loss_all_rounds": 1.1365517134094238,
+    "loss_final": 0.7341714176432291
+   },
+   {
+    "spec": "fedasync",
+    "method": "FedAsync",
+    "seeds": 3,
+    "final": 0.7909,
+    "final_std": 0.01364338178996208,
+    "early": 0.5027866666666667,
+    "early_std": 0.03290973015521227,
+    "all_rounds": 0.7166173333333333,
+    "loss_all_rounds": 0.8576057580973308,
+    "loss_final": 0.6189614652506511
+   },
+   {
+    "spec": "fedavg",
+    "method": "FedAvg",
+    "seeds": 3,
+    "final": 0.7485533333333333,
+    "final_std": 0.02503374966364849,
+    "early": 0.42874166666666663,
+    "early_std": 0.035492391281637954,
+    "all_rounds": 0.6835396666666665,
+    "loss_all_rounds": 0.8095265908915202,
+    "loss_final": 0.6045727274576823
+   },
+   {
+    "spec": "fedbuff",
+    "method": "FedBuff",
+    "seeds": 3,
+    "final": 0.7314333333333333,
+    "final_std": 0.013495493898170422,
+    "early": 0.32504666666666665,
+    "early_std": 0.00911476579817364,
+    "all_rounds": 0.6361088333333332,
+    "loss_all_rounds": 0.9587684142252604,
+    "loss_final": 0.6845035839843749
+   },
+   {
+    "spec": "feddate_cs",
+    "method": "FEDDATE-CS",
+    "seeds": 3,
+    "final": 0.77548,
+    "final_std": 0.007498390938505874,
+    "early": 0.45098499999999997,
+    "early_std": 0.01812113177113023,
+    "all_rounds": 0.7034303333333333,
+    "loss_all_rounds": 0.7639384627787272,
+    "loss_final": 0.559023008626302
+   },
+   {
+    "spec": "mrvfl:macro:sigmoid",
+    "method": "MR-VFL (sigmoid)",
+    "seeds": 3,
+    "final": 0.7945466666666666,
+    "final_std": 0.004777958652906975,
+    "early": 0.3429533333333333,
+    "early_std": 0.036481332745513705,
+    "all_rounds": 0.6860701666666666,
+    "loss_all_rounds": 0.8169666086120605,
+    "loss_final": 0.5088764286295573
+   },
+   {
+    "spec": "port",
+    "method": "PORT",
+    "seeds": 3,
+    "final": 0.7533799999999999,
+    "final_std": 0.020364852074100638,
+    "early": 0.35295666666666675,
+    "early_std": 0.017207910164288447,
+    "all_rounds": 0.6563966666666666,
+    "loss_all_rounds": 0.8892514285786947,
+    "loss_final": 0.621899344889323
+   }
+  ]
+ }
+}

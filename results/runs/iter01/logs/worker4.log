@@ -1,0 +1,5 @@
+== fig12: Figs. 12 & 13: MR-VFL vs synchronous and asynchronous benchmarks (accuracy, loss).
+  fmnist   mrvfl:macro:sigmoid      seed=0              rounds=50 final_acc=0.7212  mean_round_time=414.9s  (1064s)
+  fmnist   mrvfl:macro:sigmoid      seed=1              rounds=50 final_acc=0.7207  mean_round_time=448.2s  (969s)
+  fmnist   mrvfl:macro:sigmoid      seed=2              rounds=50 final_acc=0.5455  mean_round_time=888.7s  (346s)
+== fig9: Fig. 9: scheduling efficiency (round time, selection time, #successful vehicles).

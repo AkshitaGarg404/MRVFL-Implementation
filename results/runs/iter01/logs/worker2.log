@@ -1,0 +1,11 @@
+== fig12: Figs. 12 & 13: MR-VFL vs synchronous and asynchronous benchmarks (accuracy, loss).
+  defer fmnist_mrvfl-macro-sigmoid_s0 (scheduler not trained yet)
+  defer fmnist_mrvfl-macro-sigmoid_s1 (scheduler not trained yet)
+  defer fmnist_mrvfl-macro-sigmoid_s2 (scheduler not trained yet)
+  fmnist   fedavg                   seed=1              rounds=50 final_acc=0.5954  mean_round_time=286.6s  (381s)
+  fmnist   fdl_fl                   seed=1              rounds=50 final_acc=0.5732  mean_round_time=280.1s  (551s)
+  fmnist   feddate_cs               seed=1              rounds=50 final_acc=0.6884  mean_round_time=571.9s  (548s)
+  fmnist   fedbuff                  seed=1              rounds=50 final_acc=0.6648  mean_round_time=203.4s  (546s)
+  fmnist   fadas                    seed=2              rounds=50 final_acc=0.6622  mean_round_time=207.5s  (438s)
+  fmnist   fedasync                 seed=2              rounds=50 final_acc=0.7634  mean_round_time=207.5s  (459s)
+  fmnist   port                     seed=1              rounds=50 final_acc=0.6647  mean_round_time=203.4s  (432s)

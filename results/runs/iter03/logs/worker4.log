@@ -1,0 +1,4 @@
+== fig8: Fig. 8: macro strategies: sigmoid (Eq. 31), linear, constant, FedAvg.
+  fmnist   avfl:macro:sigmoid       seed=0              rounds=200 final_acc=0.7836  mean_round_time=909.7s  (3866s)
+  fmnist   avfl:constant            seed=1              rounds=200 final_acc=0.7157  mean_round_time=927.3s  (4374s)
+  fmnist   fedavg                   seed=1              rounds=200 final_acc=0.6930  mean_round_time=1000.0s  (2287s)

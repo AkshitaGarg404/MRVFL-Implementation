@@ -1,0 +1,30 @@
+# ---- needed locally, not on GitHub ----
+# datasets (~2.5 GB; the loaders download them to ./data on first use)
+data
+# the paper itself (copyrighted; get it from IEEE Xplore)
+*.pdf
+# trained scheduler checkpoints (~10 MB each; recreate with experiments/train_scheduler.py)
+*.pt
+# first-pass results from before the iteration protocol (superseded by results/runs/)
+results/*
+!results/runs/
+# lock files left by an interrupted run (experiments/figures.py)
+*.lock
+
+# ---- Python / tools ----
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+
+# ---- editors / OS / assistants ----
+.vscode/
+.idea/
+.DS_Store
+.claude/
+
+# personal explainer page (kept locally)
+MR-VFL explained.html

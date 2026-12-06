@@ -1,0 +1,20 @@
+training mamba scheduler on fmnist: 15 episodes x 10 rounds
+  FL run 0: predictor pred/true median = 1.00
+  episode=1  reward=114.2741  success_rate=0.9556  accuracy=0.4561  dual_lambda=0.0000  fail_lambda=0.4972  actor_loss=-1.5886  critic_loss=0.4304  term_time=0.7935  term_acc=0.0364  term_fair=0.0236  term_acc_absmean=0.3219  fail_rate=0.0458
+  episode=2  reward=164.5898  success_rate=0.9655  accuracy=0.5984  dual_lambda=0.0000  fail_lambda=0.4895  actor_loss=-2.6376  critic_loss=0.2653  term_time=0.8003  term_acc=0.1097  term_fair=0.0303  term_acc_absmean=0.2285  fail_rate=0.0354
+  episode=3  reward=168.8187  success_rate=0.9260  accuracy=0.6947  dual_lambda=0.0000  fail_lambda=0.5015  actor_loss=-3.1528  critic_loss=0.2652  term_time=0.7898  term_acc=0.0277  term_fair=0.0277  term_acc_absmean=0.1433  fail_rate=0.0741
+  episode=4  reward=166.2779  success_rate=0.9276  accuracy=0.7296  dual_lambda=0.0000  fail_lambda=0.5126  actor_loss=-3.7027  critic_loss=0.1957  term_time=0.6923  term_acc=0.0363  term_fair=0.0343  term_acc_absmean=0.1204  fail_rate=0.0730
+  episode=5  reward=169.5289  success_rate=0.9169  accuracy=0.7149  dual_lambda=0.0000  fail_lambda=0.5292  actor_loss=-4.0305  critic_loss=0.1876  term_time=0.6944  term_acc=0.0242  term_fair=0.0319  term_acc_absmean=0.1051  fail_rate=0.0830
+  FL run 1: predictor pred/true median = 0.98
+  episode=6  reward=102.9740  success_rate=0.9347  accuracy=0.3933  dual_lambda=0.0000  fail_lambda=0.5369  actor_loss=-4.4218  critic_loss=0.2573  term_time=0.8360  term_acc=-0.0573  term_fair=0.0214  term_acc_absmean=0.3709  fail_rate=0.0654
+  episode=7  reward=151.6876  success_rate=0.9591  accuracy=0.6785  dual_lambda=0.0000  fail_lambda=0.5323  actor_loss=-4.7653  critic_loss=0.2646  term_time=0.8069  term_acc=0.0414  term_fair=0.0274  term_acc_absmean=0.2321  fail_rate=0.0404
+  episode=8  reward=162.3294  success_rate=0.9459  accuracy=0.7048  dual_lambda=0.0000  fail_lambda=0.5344  actor_loss=-5.1252  critic_loss=0.2578  term_time=0.7314  term_acc=0.0378  term_fair=0.0333  term_acc_absmean=0.2102  fail_rate=0.0535
+  episode=9  reward=156.0058  success_rate=0.9488  accuracy=0.6933  dual_lambda=0.0000  fail_lambda=0.5350  actor_loss=-5.4885  critic_loss=0.2473  term_time=0.6672  term_acc=-0.0058  term_fair=0.0325  term_acc_absmean=0.1695  fail_rate=0.0511
+  episode=10  reward=169.9151  success_rate=0.9585  accuracy=0.7180  dual_lambda=0.0000  fail_lambda=0.5307  actor_loss=-5.6612  critic_loss=0.2732  term_time=0.6703  term_acc=0.0025  term_fair=0.0363  term_acc_absmean=0.1094  fail_rate=0.0415
+  FL run 2: predictor pred/true median = 1.01
+  episode=11  reward=149.6450  success_rate=0.9732  accuracy=0.5311  dual_lambda=0.0000  fail_lambda=0.5191  actor_loss=-5.9377  critic_loss=0.2733  term_time=0.8560  term_acc=0.1903  term_fair=0.0279  term_acc_absmean=0.3077  fail_rate=0.0261
+  episode=12  reward=145.8459  success_rate=0.9552  accuracy=0.6501  dual_lambda=0.0000  fail_lambda=0.5165  actor_loss=-6.2660  critic_loss=0.3059  term_time=0.7830  term_acc=0.0424  term_fair=0.0293  term_acc_absmean=0.2242  fail_rate=0.0455
+  episode=13  reward=160.8383  success_rate=0.9381  accuracy=0.6850  dual_lambda=0.0000  fail_lambda=0.5225  actor_loss=-6.6269  critic_loss=0.2875  term_time=0.7297  term_acc=0.0386  term_fair=0.0287  term_acc_absmean=0.1574  fail_rate=0.0617
+  episode=14  reward=171.7318  success_rate=0.9631  accuracy=0.7332  dual_lambda=0.0000  fail_lambda=0.5159  actor_loss=-6.8635  critic_loss=0.2956  term_time=0.6761  term_acc=0.0299  term_fair=0.0357  term_acc_absmean=0.1146  fail_rate=0.0365
+  episode=15  reward=173.8796  success_rate=0.9793  accuracy=0.7373  dual_lambda=0.0000  fail_lambda=0.5013  actor_loss=-7.0332  critic_loss=0.2801  term_time=0.6367  term_acc=0.0252  term_fair=0.0366  term_acc_absmean=0.1142  fail_rate=0.0208
+saved ./results/runs/iter02/scheduler/mamba_fmnist.pt
